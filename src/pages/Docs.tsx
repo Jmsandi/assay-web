@@ -216,7 +216,7 @@ export default function Docs() {
                 A session <strong>without</strong> <code>identity</code> is decided <code>approve</code> (reason <code>contact_verified</code>) as soon as every code is confirmed, and you get the webhook then. With <code>identity</code>, the decision is the identity check&apos;s, and it is never <code>approve</code> while a code is unconfirmed.
               </p>
               <p>
-                Assay sends the codes. You can send them through your own provider instead, per mode, under <strong>Settings → Verification steps</strong>: Twilio or your own SMS API for texts, your own mail server for email. A provider is used only after it delivers a test code you type back.
+                Assay sends the codes. You can send them through your own provider instead, per mode, under <strong>Settings → Verification steps</strong>: Twilio or your own SMS API for texts; for email, your own domain (Assay sends from your address once you add three DNS records) or your own mail server. A provider is used only after it delivers a test code you type back.
               </p>
             </Section>
 
